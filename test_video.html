@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>PSA Bigscreens - Test de video</title>
+<style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }
+    video { width: 100%; height: 100%; object-fit: cover; }
+</style>
+</head>
+<body>
+    <!--
+        Video publico de prueba (Big Buck Bunny, Blender Foundation, CC-BY),
+        servido directo por Google como archivo mp4 -- SIN iframe de por medio.
+        Si esto SI se ve en la pantalla del juego: el problema es especifico
+        del iframe de YouTube (sospecha A).
+        Si esto TAMBIEN sale negro (aunque sea con controls visibles o no):
+        el problema es mas general con <video> en el DUI (sospecha B).
+    -->
+    <video autoplay muted loop playsinline
+        src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4">
+    </video>
+</body>
+</html>
